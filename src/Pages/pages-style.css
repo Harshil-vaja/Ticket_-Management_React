@@ -1,0 +1,420 @@
+/* App.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f8;
+}
+
+.app-container {
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #354259;
+  color: white;
+  padding: 10px 20px;
+}
+.logout-btn{
+  width: 50px;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  background-color: #a29e9e;
+  color: black;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Login.css */
+.full-background {
+    background-color: white;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    min-height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.container {
+    display: flex;
+    width: 100%;
+    height: 650px;
+    margin-left: 40px;
+    margin-right: 40px;
+    box-sizing: border-box;
+    background: rgb(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.5);
+}
+.container form{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.icon-section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  width: 50%;
+}
+.icon-section img{
+  width: 100%;
+  max-height: 550px;
+  display: flex;
+  box-sizing: border-box;
+}
+.login-form-section{
+  display: flex;
+  width: 50%;
+  flex-direction: column;
+  margin-right: 20px;
+}
+form h1{
+    color: black;
+    width: 400px;
+}
+.input-fields { 
+  display: flex;
+    padding: 10px 0px;
+    box-sizing: border-box;
+}
+.input-type{
+  display:  flex;
+    height: 40px;
+    width: 100%;
+    background-color: transparent;
+    color: black;
+    border-radius: 13px;
+    border: 1px solid black;
+    padding-left: 10px;
+    box-sizing: border-box;
+}
+::placeholder{
+    color: black;
+}
+.row-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 0px;
+    margin-right: 0px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+.remember{
+    color: black;
+}
+.forgot {
+    padding-right: 10px;
+    color: rgb(50, 36, 243);
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+.btn{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  padding-right: 10px;
+}
+.btn1 {
+    height: 45px;
+    color: white;
+    background: linear-gradient(to right, darkblue, red);
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+.btn-field{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  padding-right: 10px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  border-radius: 10px;
+}
+.btn2 {
+  width: 40%;
+    height: 45px;
+    color: black;
+    background: rgb(255, 255, 255);
+    border-radius: 10px;
+    border: 1px solid black;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+}
+.btn3 {
+  width: 40%;
+    height: 45px;
+    color: white;
+    background: rgb(64, 79, 162);
+    border-radius: 10px;
+    border: 1px solid black;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+@media (max-width: 800px) and (min-width: 600px){
+ .container form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+  .icon-section img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    height: 50%;
+  }
+  .icon-section img{
+    width: 70%;
+    display: flex;
+    box-sizing: border-box;
+  }
+  .login-form-section{
+    display: flex;
+    box-sizing: border-box;
+    height: 60%;
+    width: 90%;
+    margin: 0px 40px;
+    flex-direction: column;
+  }
+}
+@media (max-width: 600px){
+  .full-background {
+    background-color: white;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+  }
+  .container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+    box-shadow: none;
+    outline: none;
+    margin: 0px;
+    padding: 0px;
+  }
+  .container form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+  .icon-section img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    height: 50%;
+  }
+  .icon-section img{
+    width: 90%;
+    display: flex;
+    box-sizing: border-box;
+  }
+  .login-form-section{
+    display: flex;
+    box-sizing: border-box;
+    height: 60%;
+    width: 90%;
+    margin: 0px 40px;
+    flex-direction: column;
+  }
+}
+
+/* TicketForm.css */
+.ticket-form {
+  width: 100%;
+  justify-content: start;
+  flex-wrap: wrap;
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+.ticket-form input, .ticket-form select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 29%;
+  min-width: 200px;
+}
+.ticket-form button{
+  width: 100px;
+  height: 45px;
+  background-color: #354259;
+  color: white;
+  border-radius: 10px;
+  border: none;
+}
+@media (max-width: 750px){
+  .ticket-form input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 45%;
+    min-width: 200px;
+  }
+  .ticket-form select{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 40%;
+    min-width: 200px;
+  }
+}
+@media (max-width: 600px){
+  .ticket-form input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    min-width: 200px;
+  }
+  .ticket-form select{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 50%;
+    min-width: 200px;
+  }
+}
+
+/* Dashboard.css */
+.dashboard {
+  flex-wrap: wrap;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+}
+.column {
+  flex: 1;
+  min-width: 250px;
+  background: #e8eaf6;
+  padding: 10px;
+  border-radius: 10px;
+}
+.column h3 {
+  text-align: center;
+}
+
+/* TicketCard.css */
+.ticket-card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+  word-break: break-all;
+  overflow-wrap: break-word;
+  white-space: normal; 
+}
+.ticket-card:hover {
+  transform: scale(1.02);
+}
+.ticket-card h4{
+  font-size: 15px;
+  display: flex;
+}
+.ticket-card p{
+  display: flex;
+  box-sizing: border-box;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  max-width: 100%;
+}
+
+/* statusBar */
+.stats-bar {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+
+.stat-card {
+  padding: 12px 16px;
+  border-radius: 10px;
+  min-width: 120px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #333;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+}
+
+/* Status specific backgrounds */
+.total {
+  background-color: #d0ebff; /* light blue */
+}
+.assigned {
+  background-color: #ffe5b4; /* light orange */
+}
+.in-process {
+  background-color: #fff9c4; /* light yellow */
+}
+.resolved {
+  background-color: #c8e6c9; /* light green */
+}
+.deployed {
+  background-color: #e1bee7; /* light purple */
+}
+.closed {
+  background-color: #e0e0e0; /* light gray */
+}
+
+.label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.value {
+  font-size: 24px;
+  font-weight: 700;
+}
